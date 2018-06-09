@@ -14,7 +14,7 @@
             <input:CheckBox Text="Hello World I'm Option 2" IsChecked="True" />
 ```
 
- Binding
+Binding
 This have Two-Way Binding also.
 
 ```xml
@@ -23,6 +23,8 @@ This have Two-Way Binding also.
 You can set it from your ViewModel or it'll change your ViewModel's property when user checked.
 
 ***
+
+<br /><br /><br /><br />
 
 ***
 ## Type
@@ -46,8 +48,7 @@ This have One-Way Binding also.
 ```
 ***
 
-
-
+<br /><br /><br /><br />
 
 ***
 
@@ -73,6 +74,7 @@ This property is One-Way Binding property.It can't be changed at runtime by user
 
 ***
 
+<br /><br /><br /><br />
 
 ***
 
@@ -100,6 +102,8 @@ This have One-Way Binding also.
 
 ***
 
+<br /><br /><br /><br />
+
 ***
 ## Color
 ***
@@ -123,6 +127,7 @@ This have One-Way Binding also.
 
 ***
 
+<br /><br /><br /><br />
 
 ***
 ## TextColor
@@ -144,6 +149,8 @@ This have One-Way Binding also.
 ```
 ***
 
+<br /><br /><br /><br />
+
 ***
 ## TextFontSize
 ***
@@ -161,6 +168,8 @@ This have One-Way Binding also.
 ```
 ***
 
+<br /><br /><br /><br />
+
 ***
 ## BoxSizeRequest
 ***
@@ -177,6 +186,8 @@ This have One-Way Binding also.
    <input:CheckBox BoxSizeRequest="{Binding YourSize}" Text="Option"/>
 ```
 ***
+
+<br /><br /><br /><br />
 
 ***
 ## IsDisabled
