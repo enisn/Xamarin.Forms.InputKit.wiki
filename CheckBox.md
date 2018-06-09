@@ -3,11 +3,13 @@
 
 ***
 <img  alt="Xamarin Forms CheckBox IsChecked" src="http://enisnecipoglu.com/images/InputKit/CheckBox_IsChecked_1.PNG" height="50" />
+
 ```xml
             <input:CheckBox Text="Consetetur eum kasd eos" IsChecked="False" />
 ```
 
 <img  alt="Xamarin Forms CheckBox IsChecked" src="http://enisnecipoglu.com/images/InputKit/CheckBox_IsChecked_0.PNG" height="50" />
+
 ```xml
             <input:CheckBox Text="Hello World I'm Option 2" IsChecked="True" />
 ```
@@ -77,10 +79,11 @@ This have One-Way Binding also.
 ## Color
 ***
 <img  alt="Xamarin Forms CheckBox Background Color" src="http://enisnecipoglu.com/images/InputKit/CheckBox_Color.PNG" height="50" />
+
 ```xml
    <input:CheckBox Color="Blue" IsChecked="True" Text="Option 2"/>
 ```
-Allows to change box's background of CheckBox
+Allows to change Checked icon color of CheckBox
 
 Binding
 This have One-Way Binding also.
@@ -91,3 +94,61 @@ This have One-Way Binding also.
    <!--YOU CAN USE DYNAMICRESOURCE FROM APP.XAML-->
    <input:CheckBox Color="{DynamicResource YourColor}" IsChecked="True" Text="Option 2"/>
 ```
+
+
+***
+
+
+***
+## TextColor
+***
+<img  alt="Xamarin Forms CheckBox Background Color" src="http://enisnecipoglu.com/images/InputKit/CheckBox_TextColor.PNG" height="50" />
+
+```xml
+   <input:CheckBox TextColor="Purple" Text="Option"/>
+```
+
+Binding
+This have One-Way Binding also.
+
+```xml
+   <input:CheckBox TextColor="{Binding YourColor}" Text="Option"/>
+   <!-- OR -->
+   <!--YOU CAN USE DYNAMICRESOURCE FROM APP.XAML-->
+   <input:CheckBox TextColor="{DynamicResource YourColor}" Text="Option"/>
+```
+***
+
+***
+## TextFontSize
+***
+<img  alt="Xamarin Forms CheckBox Background Color" src="http://enisnecipoglu.com/images/InputKit/CheckBox_TextFontSize.PNG" height="50" />
+
+```xml
+   <input:CheckBox TextFontSize="30" Text="Option" />
+```
+
+Binding
+This have One-Way Binding also.
+
+```xml
+   <input:CheckBox TextFontSize="{Binding YourSize}" Text="Option"/>
+```
+***
+
+***
+## BoxSizeRequest
+***
+<img  alt="Xamarin Forms CheckBox Background Color" src="http://enisnecipoglu.com/images/InputKit/CheckBox_BoxSizeRequest.PNG" height="100" />
+
+```xml
+   <input:CheckBox BoxSizeRequest="100" Text="Option"/>
+```
+
+Binding
+This have One-Way Binding also.
+
+```xml
+   <input:CheckBox BoxSizeRequest="{Binding YourSize}" Text="Option"/>
+```
+***
