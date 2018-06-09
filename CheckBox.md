@@ -1,6 +1,8 @@
 
 ## IsChecked
 
+***
+
 ```xml
             <input:CheckBox Text="Consetetur eum kasd eos" IsChecked="False" />
 ```
@@ -10,8 +12,7 @@
             <input:CheckBox Text="Hello World I'm Option 2" IsChecked="True" />
 ```
 <img  alt="Xamarin Forms CheckBox IsChecked" src="http://enisnecipoglu.com/images/InputKit/CheckBox_IsChecked_0.PNG" height="50" />
-
-### Binding
+ Binding
 This have Two-Way Binding also.
 
 ```xml
@@ -21,7 +22,11 @@ You can set it from your ViewModel or it'll change your ViewModel's property whe
 
 ***
 
+***
+
 ## Key
+
+***
 
 ```xml
   <input:CheckBox Text="Hello I'm Option 1" Key="1" />
@@ -29,7 +34,7 @@ You can set it from your ViewModel or it'll change your ViewModel's property whe
 ```
 Key just a **Int32 **value to keep inside of CheckBox, You can keep Id or something else inside it.
 
-###  Binding
+Binding
 This have Two-Way Binding also.
 
 ```xml
@@ -42,7 +47,11 @@ This property is One-Way Binding property.It can't be changed at runtime by user
 ***
 
 
+***
+
 ## BoxBackgroundColor
+
+***
 
 ```xml
    <input:CheckBox BoxBackgroundColor="Aqua" IsChecked="True" Text="Option 1"/>
@@ -51,7 +60,7 @@ This property is One-Way Binding property.It can't be changed at runtime by user
 
 Allows to change box's background of CheckBox
 
-### Binding
+Binding
 This have One-Way Binding also.
 
 ```xml
