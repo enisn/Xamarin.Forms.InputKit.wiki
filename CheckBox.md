@@ -2,16 +2,16 @@
 ## IsChecked
 
 ***
-
+<img  alt="Xamarin Forms CheckBox IsChecked" src="http://enisnecipoglu.com/images/InputKit/CheckBox_IsChecked_1.PNG" height="50" />
 ```xml
             <input:CheckBox Text="Consetetur eum kasd eos" IsChecked="False" />
 ```
-<img  alt="Xamarin Forms CheckBox IsChecked" src="http://enisnecipoglu.com/images/InputKit/CheckBox_IsChecked_1.PNG" height="50" />
 
+<img  alt="Xamarin Forms CheckBox IsChecked" src="http://enisnecipoglu.com/images/InputKit/CheckBox_IsChecked_0.PNG" height="50" />
 ```xml
             <input:CheckBox Text="Hello World I'm Option 2" IsChecked="True" />
 ```
-<img  alt="Xamarin Forms CheckBox IsChecked" src="http://enisnecipoglu.com/images/InputKit/CheckBox_IsChecked_0.PNG" height="50" />
+
  Binding
 This have Two-Way Binding also.
 
@@ -52,11 +52,12 @@ This property is One-Way Binding property.It can't be changed at runtime by user
 ## BoxBackgroundColor
 
 ***
+<img  alt="Xamarin Forms CheckBox Background Color" src="http://enisnecipoglu.com/images/InputKit/CheckBox_BoxBackground.PNG" height="50" />
 
 ```xml
    <input:CheckBox BoxBackgroundColor="Aqua" IsChecked="True" Text="Option 1"/>
 ```
-<img  alt="Xamarin Forms CheckBox Background Color" src="http://enisnecipoglu.com/images/InputKit/CheckBox_BoxBackground.PNG" height="50" />
+
 
 Allows to change box's background of CheckBox
 
@@ -71,3 +72,22 @@ This have One-Way Binding also.
 ```
 
 ***
+
+***
+## Color
+***
+<img  alt="Xamarin Forms CheckBox Background Color" src="http://enisnecipoglu.com/images/InputKit/CheckBox_Color.PNG" height="50" />
+```xml
+   <input:CheckBox Color="Blue" IsChecked="True" Text="Option 2"/>
+```
+Allows to change box's background of CheckBox
+
+Binding
+This have One-Way Binding also.
+
+```xml
+   <input:CheckBox Color="{Binding YourColor}" IsChecked="True" Text="Option 2"/>
+   <!-- OR -->
+   <!--YOU CAN USE DYNAMICRESOURCE FROM APP.XAML-->
+   <input:CheckBox Color="{DynamicResource YourColor}" IsChecked="True" Text="Option 2"/>
+```
