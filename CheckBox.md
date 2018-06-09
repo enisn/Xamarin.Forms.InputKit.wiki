@@ -56,7 +56,9 @@ This have One-Way Binding also.
 
 ```xml
    <input:CheckBox BoxBackgroundColor="{Binding YourColor}" IsChecked="True" Text="Option 1"/>
-         <!-- OR -->
-            <!--YOU CAN USE DYNAMICRESOURCE FROM APP.XAML-->
+   <!-- OR -->
+   <!--YOU CAN USE DYNAMICRESOURCE FROM APP.XAML-->
+   <input:CheckBox BoxBackgroundColor="{DynamicResource YourColor}" IsChecked="True" Text="Option 1"/>
 ```
-This property is One-Way Binding property.It can't be changed at runtime by user. This is only have Source to View Binding.
+
+***
