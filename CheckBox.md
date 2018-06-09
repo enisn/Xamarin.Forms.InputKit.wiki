@@ -25,6 +25,31 @@ You can set it from your ViewModel or it'll change your ViewModel's property whe
 ***
 
 ***
+## Type
+***
+<img  alt="Xamarin Forms CheckBox Background Color" src="http://enisnecipoglu.com/images/InputKit/CheckBox_Types.PNG" height="280" />
+
+```xml
+      <input:CheckBox Text="Option 1" Type="Box"   IsChecked="True" />
+      <input:CheckBox Text="Option 1" Type="Check" IsChecked="True" />
+      <input:CheckBox Text="Option 1" Type="Cross" IsChecked="True" />
+      <input:CheckBox Text="Option 1" Type="Star"  IsChecked="True" />
+```
+
+There are 4 Types for CheckBox. **Box** is default Type.
+
+Binding
+This have One-Way Binding also.
+
+```xml
+   <input:CheckBox IsDisabled="{Binding YourBooleanProperty}" Text="Option 1"/>
+```
+***
+
+
+
+
+***
 
 ## Key
 
@@ -40,8 +65,8 @@ Binding
 This have Two-Way Binding also.
 
 ```xml
-  <input:CheckBox Text="Hello I'm Option 1" Key="{Binding YourFirstProperty}" />
-  <input:CheckBox Text="Hello I'm Option 2" Key="{Binding YourSecondProperty}" />
+  <input:CheckBox Text="I'm Option 1" Key="{Binding YourFirstProperty}" />
+  <input:CheckBox Text="I'm Option 2" Key="{Binding YourSecondProperty}" />
 ```
 This property is One-Way Binding property.It can't be changed at runtime by user. This is only have Source to View Binding.
 
@@ -152,3 +177,23 @@ This have One-Way Binding also.
    <input:CheckBox BoxSizeRequest="{Binding YourSize}" Text="Option"/>
 ```
 ***
+
+***
+## IsDisabled
+***
+<img  alt="Xamarin Forms CheckBox Background Color" src="http://enisnecipoglu.com/images/InputKit/CheckBox_IsDisabled.PNG" height="150" />
+
+```xml
+   <input:CheckBox IsDisabled="true" Text="Option 1"/>
+   <input:CheckBox IsDisabled="true" Text="Option 1" IsChecked="True"/>
+```
+Disables the checkbox. Opacity will be 0.6 and user can not interact with it.
+
+Binding
+This have One-Way Binding also.
+
+```xml
+   <input:CheckBox IsDisabled="{Binding YourBooleanProperty}" Text="Option 1"/>
+```
+***
+
