@@ -1,3 +1,30 @@
+***
+## Type
+***
+<img  alt="Xamarin Forms CheckBox Background Color" src="http://enisnecipoglu.com/images/InputKit/CheckBox_Types.PNG" height="280" />
+
+```xml
+      <input:CheckBox Text="Option 1" Type="Box"   IsChecked="True" />
+      <input:CheckBox Text="Option 1" Type="Check" IsChecked="True" />
+      <input:CheckBox Text="Option 1" Type="Cross" IsChecked="True" />
+      <input:CheckBox Text="Option 1" Type="Star"  IsChecked="True" />
+```
+
+There are 4 Types for CheckBox. **Box** is default Type.
+
+Binding
+This have One-Way Binding also.
+
+```xml
+   <input:CheckBox IsDisabled="{Binding YourBooleanProperty}" Text="Option 1"/>
+```
+***
+
+<br /><br /><br /><br />
+
+
+
+***
 
 ## IsChecked
 
@@ -26,29 +53,7 @@ You can set it from your ViewModel or it'll change your ViewModel's property whe
 
 <br /><br /><br /><br />
 
-***
-## Type
-***
-<img  alt="Xamarin Forms CheckBox Background Color" src="http://enisnecipoglu.com/images/InputKit/CheckBox_Types.PNG" height="280" />
 
-```xml
-      <input:CheckBox Text="Option 1" Type="Box"   IsChecked="True" />
-      <input:CheckBox Text="Option 1" Type="Check" IsChecked="True" />
-      <input:CheckBox Text="Option 1" Type="Cross" IsChecked="True" />
-      <input:CheckBox Text="Option 1" Type="Star"  IsChecked="True" />
-```
-
-There are 4 Types for CheckBox. **Box** is default Type.
-
-Binding
-This have One-Way Binding also.
-
-```xml
-   <input:CheckBox IsDisabled="{Binding YourBooleanProperty}" Text="Option 1"/>
-```
-***
-
-<br /><br /><br /><br />
 
 ***
 
