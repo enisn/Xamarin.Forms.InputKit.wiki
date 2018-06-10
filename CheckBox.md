@@ -12,12 +12,6 @@
 
 There are 4 Types for CheckBox. **Box** is default Type.
 
-Binding
-This have One-Way Binding also.
-
-```xml
-   <input:CheckBox IsDisabled="{Binding YourBooleanProperty}" Text="Option 1"/>
-```
 ***
 
 <br /><br /><br /><br />
