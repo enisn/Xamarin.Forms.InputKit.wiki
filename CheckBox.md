@@ -35,7 +35,7 @@ There are 4 Types for CheckBox. **Box** is default Type.
             <input:CheckBox Text="Hello World I'm Option 2" IsChecked="True" />
 ```
 
-Binding
+Binding:
 This have Two-Way Binding also.
 
 ```xml
@@ -61,7 +61,7 @@ You can set it from your ViewModel or it'll change your ViewModel's property whe
 ```
 Key just a **Int32 **value to keep inside of CheckBox, You can keep Id or something else inside it.
 
-Binding
+Binding:
 This have Two-Way Binding also.
 
 ```xml
@@ -89,7 +89,7 @@ This property is One-Way Binding property.It can't be changed at runtime by user
 
 Allows to change box's background of CheckBox
 
-Binding
+Binding:
 This have One-Way Binding also.
 
 ```xml
@@ -113,7 +113,7 @@ This have One-Way Binding also.
 ```
 Allows to change Checked icon color of CheckBox
 
-Binding
+Binding:
 This have One-Way Binding also.
 
 ```xml
@@ -137,7 +137,7 @@ This have One-Way Binding also.
    <input:CheckBox TextColor="Purple" Text="Option"/>
 ```
 
-Binding
+Binding:
 This have One-Way Binding also.
 
 ```xml
@@ -159,7 +159,7 @@ This have One-Way Binding also.
    <input:CheckBox TextFontSize="30" Text="Option" />
 ```
 
-Binding
+Binding:
 This have One-Way Binding also.
 
 ```xml
@@ -178,7 +178,7 @@ This have One-Way Binding also.
    <input:CheckBox BoxSizeRequest="100" Text="Option"/>
 ```
 
-Binding
+Binding:
 This have One-Way Binding also.
 
 ```xml
@@ -199,7 +199,7 @@ This have One-Way Binding also.
 ```
 Disables the checkbox. Opacity will be 0.6 and user can not interact with it.
 
-Binding
+Binding:
 This have One-Way Binding also.
 
 ```xml
