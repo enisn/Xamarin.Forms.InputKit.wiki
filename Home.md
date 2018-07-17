@@ -9,4 +9,4 @@ This Package Includes:
 * [RadioButtonGroupView](#link)
 * [FormView](#link)
 * [IconView](#link)
-* [SelectionView](#link)
+* [SelectionView](https://github.com/enisn/Xamarin.Forms.InputKit/wiki/SelectionView)
