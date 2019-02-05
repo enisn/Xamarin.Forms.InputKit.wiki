@@ -85,13 +85,14 @@ Just set SelectionType and ColumnNumber(*default is 2*), and bind ItemsSource an
 ```
 You'll get this view:
 
-<img src="https://scontent.xx.fbcdn.net/v/t1.15752-0/p280x280/37307333_2014282508582852_3918354395636432896_n.png?_nc_cat=0&_nc_ad=z-m&_nc_cid=0&oh=b2bfd0127eaa10595f4c802af5f26298&oe=5BEC2CCE" height="480"/>
+<img src="https://i.ibb.co/fqb9XBW/37284607-2014282505249519-1162632313993953280-n.png" height="480"/>
 
 
 And you can see it'll send SelectedItem to your ViewModel:
 
 
-<img src="https://scontent-frx5-1.xx.fbcdn.net/v/t1.15752-9/37244622_2014279031916533_1529977327767781376_n.png?_nc_cat=0&oh=a7a97bbd11d14c1a50552d4973a58f4d&oe=5BE3888E"/>
+<img src="https://i.ibb.co/fGgMtcB/37244622-2014279031916533-1529977327767781376-n.png"/>
+
 
 <hr />
 Best Regards...
