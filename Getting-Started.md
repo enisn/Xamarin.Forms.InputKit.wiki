@@ -40,3 +40,17 @@ This platform is Experimental. Some of features may not work!
 It's not recommended to release your projects with InputKit on UWP platform.
 
 But if want a try. No more code needed on UWP too.
+
+<hr>
+
+# Using at your Project
+ - Go to your XAML page and add  following xml namespace to your **ContentPage** tag as like [this sample](https://github.com/enisn/Xamarin.Forms.InputKit/blob/f9aba6b7ce104c1466b521a59830d69956e5cc54/Sample.InputKit/Sample.InputKit/MainPage.xaml#L5)
+```csharp
+xmlns:input="clr-namespace:Plugin.InputKit.Shared.Controls;assembly=Plugin.InputKit"
+```
+*[See how it should be done at sample](https://github.com/enisn/Xamarin.Forms.InputKit/blob/f9aba6b7ce104c1466b521a59830d69956e5cc54/Sample.InputKit/Sample.InputKit/MainPage.xaml#L5)*
+
+- Then use it at wherever you want in your page with defined prefix `input` like following code:
+```csharp
+<input:CheckBox Text="Option 5" IsChecked="True" Type="Material"/>
+```
