@@ -1,6 +1,5 @@
 # Getting Started with InputKit
-Importing and using **InputKit** is easy as possible. It's plug & play logic. Just add to your project and use it. 
-> No more Init(); methods for your each platform !
+Importing and using **InputKit** is easy as possible. Just follow steps below;
 
 <hr />
 
@@ -31,7 +30,21 @@ Controls in InputKit uses current android activity to make some actions like ope
 <hr />
 
 ### iOS
-Nothing more. Just Plug & Play!
+**REMINDING:** If you're using 2.X.X version and renderers doesn't work, try apply [these steps](https://github.com/enisn/Xamarin.Forms.InputKit/issues/75#issuecomment-467918443).
+
+Just go your **AppDelegate.cs** and find **FinishedLaunching** method. 
+Add `Plugin.InputKit.Platforms.iOS.Config.Init();`
+
+```csharp
+        public override bool FinishedLaunching(UIApplication app, NSDictionary options)
+        {
+            global::Xamarin.Forms.Forms.Init();
+            LoadApplication(new App());
+            // This Initalization works only v.3.0.0-pre2 and above
+            Plugin.InputKit.Platforms.iOS.Config.Init(); // < --- Add here
+            return base.FinishedLaunching(app, options);
+        }
+```
 
 <hr />
 
