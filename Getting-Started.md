@@ -13,13 +13,11 @@ This plugin published on [NuGet](https://www.nuget.org/) to much more quicker im
 ### Android
 If you use it on Android platform there is just one more step.
 
-- **Right Click** to your solution and go **Manage NuGet Packages**.
-- Find and Install [Plugin.CurrentActivity](https://github.com/jamesmontemagno/CurrentActivityPlugin) from NuGet to your only Android Project!
 - Add following code to **OnCreate** method of your **MainActivity** in Android Project.
 ```csharp
 //...
 base.OnCreate(savedInstanceState);
-CrossCurrentActivity.Current.Init(this, savedInstanceState); // < ---- Add here
+Plugin.InputKit.Platforms.Droid.Config.Init(this,savedInstance); // < ---- Add here
 LoadApplication(new App());
 //...
 ```
