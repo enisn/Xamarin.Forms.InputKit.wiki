@@ -17,7 +17,7 @@ If you use it on Android platform there is just one more step.
 ```csharp
 //...
 base.OnCreate(savedInstanceState);
-Plugin.InputKit.Platforms.Droid.Config.Init(this,savedInstance); // < ---- Add here
+Plugin.InputKit.Platforms.Droid.Config.Init(this,savedInstanceState); // < ---- Add here
 LoadApplication(new App());
 //...
 ```
