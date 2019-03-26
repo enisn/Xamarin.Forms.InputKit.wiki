@@ -28,9 +28,9 @@ Controls in InputKit uses current android activity to make some actions like ope
 <hr />
 
 ### iOS
-**REMINDING:** If you're using 2.X.X version and renderers doesn't work, try apply [these steps](https://github.com/enisn/Xamarin.Forms.InputKit/issues/75#issuecomment-467918443).
+> **REMINDING:** If you're using 2.X.X version and renderers doesn't work, try apply [these steps](https://github.com/enisn/Xamarin.Forms.InputKit/issues/75#issuecomment-467918443).
 
-Just go your **AppDelegate.cs** and find **FinishedLaunching** method. 
+* Just go your **AppDelegate.cs** and find **FinishedLaunching** method. 
 Add `Plugin.InputKit.Platforms.iOS.Config.Init();`
 
 ```csharp
