@@ -4,7 +4,7 @@ Importing and using **InputKit** is easy as possible. Just follow steps below;
 <hr />
 
 # Adding to your project
-This plugin published on [NuGet](https://www.nuget.org/) to much more quicker implementation.  This instructions uses nuget option.
+This plugin is published on [NuGet](https://www.nuget.org/) to much more quicker implementation.  This instructions uses nuget option.
 
 - **Right Click** to your solution and go **Manage NuGet Packages**.
 - Type to searchbar **Xamarin.Forms.InputKit** and find that package.
